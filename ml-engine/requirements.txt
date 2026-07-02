@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+xgboost==2.1.0
+catboost==1.2.6
+lightgbm==4.4.0
+joblib==1.4.2
+fastapi==0.112.0
+uvicorn[standard]==0.30.5
+pydantic==2.8.2
+openpyxl==3.1.5

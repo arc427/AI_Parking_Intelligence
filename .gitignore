@@ -1,0 +1,14 @@
+node_modules/
+.next/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ml-engine/models/*.joblib
+ml-engine/models/*.txt
+data/processed/violations_clean.csv
+.env.local
+gcp-service-account.json
+.DS_Store
+*.log

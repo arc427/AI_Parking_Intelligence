@@ -1,0 +1,130 @@
+{
+  "total_violations": 3500,
+  "date_range": {
+    "start": "2023-11-10",
+    "end": "2024-04-08"
+  },
+  "by_vehicle_type": {
+    "TWO WHEELER": 1638,
+    "CAR": 985,
+    "AUTO RICKSHAW": 496,
+    "MAXI-CAB": 143,
+    "LIGHT GOODS VEHICLE": 118,
+    "BUS": 30,
+    "VAN": 21,
+    "HEAVY GOODS VEHICLE": 21,
+    "TEMPO": 19,
+    "OTHERS": 15,
+    "JEEP": 12,
+    "TANKER": 2
+  },
+  "by_primary_violation": {
+    "NO PARKING": 1641,
+    "WRONG PARKING": 1609,
+    "PARKING IN A MAIN ROAD": 207,
+    "PARKING ON FOOTPATH": 18,
+    "PARKING NEAR ROAD CROSSING": 8,
+    "DEFECTIVE NUMBER PLATE": 7,
+    "PARKING NEAR BUSTOP/SCHOOL/HOSPITAL ETC": 6,
+    "DOUBLE PARKING": 2,
+    "PARKING NEAR TRAFFIC LIGHT OR ZEBRA CROSS": 1,
+    "PARKING OTHER THAN BUS STOP": 1
+  },
+  "by_severity": {
+    "MEDIUM": 3051,
+    "HIGH": 267,
+    "CRITICAL": 182
+  },
+  "by_validation_status": {
+    "approved": 2376,
+    "unknown": 726,
+    "rejected": 376,
+    "processing": 22
+  },
+  "by_police_station": {
+    "Upparpet": 317,
+    "HAL Old Airport": 292,
+    "Shivajinagar": 282,
+    "Vijayanagara": 256,
+    "Malleshwaram": 238,
+    "City Market": 172,
+    "Magadi Road": 143,
+    "Rajajinagar": 117,
+    "Mahadevapura": 110,
+    "Chamarajpet": 82,
+    "High ground": 78,
+    "Byatarayanapura": 70,
+    "Halasuru Gate": 70,
+    "Banaswadi": 65,
+    "Cubbon Park": 62,
+    "K.R. Pura": 62,
+    "Electronic City": 60,
+    "Sheshadripuram": 59,
+    "Jeevanbheemanagar": 59,
+    "Pulikeshinagar(F.Town)": 58
+  },
+  "by_hour": {
+    "0": 375,
+    "1": 243,
+    "2": 225,
+    "3": 192,
+    "4": 336,
+    "5": 327,
+    "6": 323,
+    "7": 210,
+    "8": 83,
+    "9": 23,
+    "10": 4,
+    "11": 4,
+    "16": 6,
+    "17": 10,
+    "18": 16,
+    "19": 56,
+    "20": 151,
+    "21": 306,
+    "22": 298,
+    "23": 312
+  },
+  "by_dow": {
+    "Friday": 1203,
+    "Thursday": 1002,
+    "Wednesday": 566,
+    "Sunday": 246,
+    "Monday": 231,
+    "Tuesday": 182,
+    "Saturday": 70
+  },
+  "by_month": {
+    "March": 1630,
+    "November": 1280,
+    "January": 214,
+    "February": 200,
+    "December": 170,
+    "April": 6
+  },
+  "top_junctions": {
+    "Safina Plaza Junction": 134,
+    "Sagar Theatre Junction": 121,
+    "KR Market Junction": 117,
+    "Hosahalli Metro Station": 101,
+    "Elite Junction": 84,
+    "Central Street Junction": 77,
+    "AS Char Street, Mysore Road": 76,
+    "Cholurpalya Junction, Magadi Road": 51,
+    "Subbanna Junction": 49,
+    "Windsor Circle": 48,
+    "MC Circle": 45,
+    "Modi Bridge Junction": 44,
+    "5th Main Road, RPC Layout": 38,
+    "RR Kalyana Mantapa, Dr. Rajkumar Road": 32,
+    "NR Road, SP Road Junction": 32
+  },
+  "junction_vs_non_junction": {
+    "at_junction": 1800,
+    "no_junction": 1700
+  },
+  "scita_sent": {
+    "true": 3201,
+    "false": 299
+  }
+}

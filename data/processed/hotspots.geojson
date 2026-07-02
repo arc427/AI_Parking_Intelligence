@@ -1,0 +1,869 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57765321608832,
+          12.976528536593062
+        ]
+      },
+      "properties": {
+        "name": "Upparpet",
+        "count": 317,
+        "avg_severity": 5.3,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6933230723498,
+          12.93783537324943
+        ]
+      },
+      "properties": {
+        "name": "HAL Old Airport",
+        "count": 292,
+        "avg_severity": 12.0,
+        "critical_count": 54
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60665947375887,
+          12.981984734042554
+        ]
+      },
+      "properties": {
+        "name": "Shivajinagar",
+        "count": 282,
+        "avg_severity": 5.0,
+        "critical_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5440713109358,
+          12.97724080390351
+        ]
+      },
+      "properties": {
+        "name": "Vijayanagara",
+        "count": 256,
+        "avg_severity": 5.2,
+        "critical_count": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56232356680673,
+          13.00481416932773
+        ]
+      },
+      "properties": {
+        "name": "Malleshwaram",
+        "count": 238,
+        "avg_severity": 4.9,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57695523355643,
+          12.964255244920482
+        ]
+      },
+      "properties": {
+        "name": "City Market",
+        "count": 172,
+        "avg_severity": 5.0,
+        "critical_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.55433938384144,
+          12.97455260399496
+        ]
+      },
+      "properties": {
+        "name": "Magadi Road",
+        "count": 143,
+        "avg_severity": 6.5,
+        "critical_count": 14
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54867999914529,
+          12.99860556068376
+        ]
+      },
+      "properties": {
+        "name": "Rajajinagar",
+        "count": 117,
+        "avg_severity": 5.1,
+        "critical_count": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.69430652609525,
+          12.995304897511913
+        ]
+      },
+      "properties": {
+        "name": "Mahadevapura",
+        "count": 110,
+        "avg_severity": 11.4,
+        "critical_count": 36
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57245464512195,
+          12.969565096341464
+        ]
+      },
+      "properties": {
+        "name": "Chamarajpet",
+        "count": 82,
+        "avg_severity": 7.1,
+        "critical_count": 9
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58769147307693,
+          12.990884817948718
+        ]
+      },
+      "properties": {
+        "name": "High ground",
+        "count": 78,
+        "avg_severity": 4.7,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58308978285714,
+          12.96474522
+        ]
+      },
+      "properties": {
+        "name": "Halasuru Gate",
+        "count": 70,
+        "avg_severity": 5.0,
+        "critical_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5359876665256,
+          12.953120229831192
+        ]
+      },
+      "properties": {
+        "name": "Byatarayanapura",
+        "count": 70,
+        "avg_severity": 5.1,
+        "critical_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66550216787883,
+          12.998600018904508
+        ]
+      },
+      "properties": {
+        "name": "Banaswadi",
+        "count": 65,
+        "avg_severity": 6.6,
+        "critical_count": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6963972967742,
+          13.009179798387096
+        ]
+      },
+      "properties": {
+        "name": "K.R. Pura",
+        "count": 62,
+        "avg_severity": 5.1,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59475335483872,
+          12.97542675
+        ]
+      },
+      "properties": {
+        "name": "Cubbon Park",
+        "count": 62,
+        "avg_severity": 5.7,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.65305537833333,
+          12.854967553333333
+        ]
+      },
+      "properties": {
+        "name": "Electronic City",
+        "count": 60,
+        "avg_severity": 5.3,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64721142881356,
+          12.965040447457628
+        ]
+      },
+      "properties": {
+        "name": "Jeevanbheemanagar",
+        "count": 59,
+        "avg_severity": 6.1,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57096819661017,
+          12.99285093220339
+        ]
+      },
+      "properties": {
+        "name": "Sheshadripuram",
+        "count": 59,
+        "avg_severity": 5.8,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.61374102586207,
+          12.995691003448275
+        ]
+      },
+      "properties": {
+        "name": "Pulikeshinagar(F.Town)",
+        "count": 58,
+        "avg_severity": 5.3,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.63884863845516,
+          12.907465555696907
+        ]
+      },
+      "properties": {
+        "name": "HSR Layout",
+        "count": 57,
+        "avg_severity": 5.3,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.67135389107143,
+          13.183413044642858
+        ]
+      },
+      "properties": {
+        "name": "Chikkajala",
+        "count": 56,
+        "avg_severity": 8.1,
+        "critical_count": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58216769625001,
+          13.05190621754049
+        ]
+      },
+      "properties": {
+        "name": "Kodigehalli",
+        "count": 56,
+        "avg_severity": 5.3,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.67957590973789,
+          12.91508949300446
+        ]
+      },
+      "properties": {
+        "name": "Bellandur",
+        "count": 53,
+        "avg_severity": 5.8,
+        "critical_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60238715,
+          12.962416913461539
+        ]
+      },
+      "properties": {
+        "name": "Ashok Nagar",
+        "count": 52,
+        "avg_severity": 5.6,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.61858333777778,
+          12.973205615555555
+        ]
+      },
+      "properties": {
+        "name": "Halasur",
+        "count": 45,
+        "avg_severity": 6.2,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56834909761905,
+          12.943614185714285
+        ]
+      },
+      "properties": {
+        "name": "Basavanagudi",
+        "count": 42,
+        "avg_severity": 4.7,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.50598391178403,
+          12.989764269577211
+        ]
+      },
+      "properties": {
+        "name": "Kamakshipalya",
+        "count": 37,
+        "avg_severity": 5.8,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58257456285713,
+          12.925301882857143
+        ]
+      },
+      "properties": {
+        "name": "Jayanagara",
+        "count": 35,
+        "avg_severity": 5.7,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59069802121212,
+          12.94952409090909
+        ]
+      },
+      "properties": {
+        "name": "Wilson Garden",
+        "count": 33,
+        "avg_severity": 5.6,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.49598750967742,
+          12.918163135483871
+        ]
+      },
+      "properties": {
+        "name": "Kengeri",
+        "count": 31,
+        "avg_severity": 7.5,
+        "critical_count": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5834211413793,
+          12.906129631034483
+        ]
+      },
+      "properties": {
+        "name": "J.P. Nagar",
+        "count": 29,
+        "avg_severity": 4.7,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59521183571428,
+          13.096916735714286
+        ]
+      },
+      "properties": {
+        "name": "Yelahanka",
+        "count": 28,
+        "avg_severity": 4.5,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60639759200001,
+          12.923763232
+        ]
+      },
+      "properties": {
+        "name": "Mico Layout",
+        "count": 25,
+        "avg_severity": 6.9,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62326709166666,
+          12.913452658333334
+        ]
+      },
+      "properties": {
+        "name": "Madiwala",
+        "count": 24,
+        "avg_severity": 5.9,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.55496841609198,
+          12.905298151339963
+        ]
+      },
+      "properties": {
+        "name": "K.S. Layout",
+        "count": 22,
+        "avg_severity": 6.6,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6197370095238,
+          12.933170357142858
+        ]
+      },
+      "properties": {
+        "name": "Adugodi",
+        "count": 21,
+        "avg_severity": 7.3,
+        "critical_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58952148095238,
+          13.038917304761904
+        ]
+      },
+      "properties": {
+        "name": "Hebbala",
+        "count": 21,
+        "avg_severity": 6.7,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54583367551234,
+          13.026349205494848
+        ]
+      },
+      "properties": {
+        "name": "Yeshwanthpura",
+        "count": 21,
+        "avg_severity": 6.6,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.574224035,
+          13.021760495
+        ]
+      },
+      "properties": {
+        "name": "Sadashivanagar",
+        "count": 20,
+        "avg_severity": 5.2,
+        "critical_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56208039333333,
+          12.922294420000002
+        ]
+      },
+      "properties": {
+        "name": "Banashankari",
+        "count": 15,
+        "avg_severity": 6.5,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.51143739999999,
+          13.051242266666666
+        ]
+      },
+      "properties": {
+        "name": "Chikkabanavara",
+        "count": 15,
+        "avg_severity": 5.2,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.50620187999999,
+          13.036206866666667
+        ]
+      },
+      "properties": {
+        "name": "Peenya",
+        "count": 15,
+        "avg_severity": 6.0,
+        "critical_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.50888381666667,
+          12.967846341666666
+        ]
+      },
+      "properties": {
+        "name": "Jnanabharathi",
+        "count": 12,
+        "avg_severity": 5.5,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.61053924166667,
+          12.8726009
+        ]
+      },
+      "properties": {
+        "name": "Hulimavu",
+        "count": 12,
+        "avg_severity": 4.9,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.63908521818182,
+          13.059639163636364
+        ]
+      },
+      "properties": {
+        "name": "Hennuru",
+        "count": 11,
+        "avg_severity": 7.3,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58960942727273,
+          13.023785545454546
+        ]
+      },
+      "properties": {
+        "name": "R.T. Nagar",
+        "count": 11,
+        "avg_severity": 4.4,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.72176332000001,
+          12.91820925
+        ]
+      },
+      "properties": {
+        "name": "Whitefield",
+        "count": 10,
+        "avg_severity": 6.5,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68042933333334,
+          13.188607633333334
+        ]
+      },
+      "properties": {
+        "name": "Devanahalli Airport",
+        "count": 9,
+        "avg_severity": 4.0,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5759342625,
+          12.9615672375
+        ]
+      },
+      "properties": {
+        "name": "V.V.Puram (C.Pet)",
+        "count": 8,
+        "avg_severity": 4.5,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62168492857143,
+          13.031898185714285
+        ]
+      },
+      "properties": {
+        "name": "K.G. Halli",
+        "count": 7,
+        "avg_severity": 8.6,
+        "critical_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54178402,
+          13.047781700000002
+        ]
+      },
+      "properties": {
+        "name": "Jalahalli",
+        "count": 5,
+        "avg_severity": 5.2,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.47545094,
+          13.02034136
+        ]
+      },
+      "properties": {
+        "name": "No Police Station",
+        "count": 5,
+        "avg_severity": 4.0,
+        "critical_count": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54979856,
+          12.8796238
+        ]
+      },
+      "properties": {
+        "name": "Thalagattapura",
+        "count": 5,
+        "avg_severity": 6.2,
+        "critical_count": 0
+      }
+    }
+  ]
+}

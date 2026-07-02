@@ -1,0 +1,1031 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57738842324243,
+          12.9766657964467
+        ]
+      },
+      "properties": {
+        "name": "Upparpet",
+        "count": 34468,
+        "avg_severity": 5.22,
+        "critical_count": 141,
+        "high_count": 1264,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60704108135008,
+          12.982141656236616
+        ]
+      },
+      "properties": {
+        "name": "Shivajinagar",
+        "count": 28044,
+        "avg_severity": 5.26,
+        "critical_count": 430,
+        "high_count": 1381,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.55983644076179,
+          13.005483700908282
+        ]
+      },
+      "properties": {
+        "name": "Malleshwaram",
+        "count": 22200,
+        "avg_severity": 4.89,
+        "critical_count": 211,
+        "high_count": 186,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 8
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.69675599081933,
+          12.943422931137647
+        ]
+      },
+      "properties": {
+        "name": "HAL Old Airport",
+        "count": 20819,
+        "avg_severity": 7.78,
+        "critical_count": 2333,
+        "high_count": 4873,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57712570529797,
+          12.964504842924374
+        ]
+      },
+      "properties": {
+        "name": "City Market",
+        "count": 17646,
+        "avg_severity": 4.75,
+        "critical_count": 283,
+        "high_count": 462,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54282851236597,
+          12.977794585932472
+        ]
+      },
+      "properties": {
+        "name": "Vijayanagara",
+        "count": 14652,
+        "avg_severity": 5.02,
+        "critical_count": 273,
+        "high_count": 375,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54861209085769,
+          12.998551503216511
+        ]
+      },
+      "properties": {
+        "name": "Rajajinagar",
+        "count": 10998,
+        "avg_severity": 5.25,
+        "critical_count": 678,
+        "high_count": 197,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58626542174697,
+          13.060295955433421
+        ]
+      },
+      "properties": {
+        "name": "Kodigehalli",
+        "count": 10916,
+        "avg_severity": 5.05,
+        "critical_count": 103,
+        "high_count": 604,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5536508927631,
+          12.974908714072203
+        ]
+      },
+      "properties": {
+        "name": "Magadi Road",
+        "count": 8558,
+        "avg_severity": 6.0,
+        "critical_count": 380,
+        "high_count": 353,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 18
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.64701898044648,
+          12.96835392968253
+        ]
+      },
+      "properties": {
+        "name": "Jeevanbheemanagar",
+        "count": 6736,
+        "avg_severity": 7.89,
+        "critical_count": 919,
+        "high_count": 939,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.69772992102699,
+          13.010588388464551
+        ]
+      },
+      "properties": {
+        "name": "K.R. Pura",
+        "count": 6546,
+        "avg_severity": 6.74,
+        "critical_count": 302,
+        "high_count": 1484,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58383983853476,
+          12.96562696274801
+        ]
+      },
+      "properties": {
+        "name": "Halasuru Gate",
+        "count": 6294,
+        "avg_severity": 5.19,
+        "critical_count": 181,
+        "high_count": 77,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.69473805403912,
+          12.993506055254752
+        ]
+      },
+      "properties": {
+        "name": "Mahadevapura",
+        "count": 6187,
+        "avg_severity": 9.23,
+        "critical_count": 1466,
+        "high_count": 1473,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.67107359760028,
+          13.182778237661982
+        ]
+      },
+      "properties": {
+        "name": "Chikkajala",
+        "count": 5834,
+        "avg_severity": 7.4,
+        "critical_count": 933,
+        "high_count": 622,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.63666495586756,
+          12.90935209632982
+        ]
+      },
+      "properties": {
+        "name": "HSR Layout",
+        "count": 5018,
+        "avg_severity": 5.07,
+        "critical_count": 75,
+        "high_count": 109,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.67913717388956,
+          12.918128022066096
+        ]
+      },
+      "properties": {
+        "name": "Bellandur",
+        "count": 4964,
+        "avg_severity": 5.49,
+        "critical_count": 250,
+        "high_count": 112,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58740038498824,
+          12.990155265949038
+        ]
+      },
+      "properties": {
+        "name": "High ground",
+        "count": 4951,
+        "avg_severity": 4.92,
+        "critical_count": 30,
+        "high_count": 106,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.53187805908104,
+          12.952647868389546
+        ]
+      },
+      "properties": {
+        "name": "Byatarayanapura",
+        "count": 4555,
+        "avg_severity": 6.23,
+        "critical_count": 667,
+        "high_count": 259,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 7
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.65629681092115,
+          12.848746542061233
+        ]
+      },
+      "properties": {
+        "name": "Electronic City",
+        "count": 4333,
+        "avg_severity": 5.97,
+        "critical_count": 198,
+        "high_count": 545,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.61364739930399,
+          12.99571990934512
+        ]
+      },
+      "properties": {
+        "name": "Pulikeshinagar(F.Town)",
+        "count": 4136,
+        "avg_severity": 5.93,
+        "critical_count": 83,
+        "high_count": 296,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62119487861587,
+          12.972900906132178
+        ]
+      },
+      "properties": {
+        "name": "Halasur",
+        "count": 4011,
+        "avg_severity": 7.3,
+        "critical_count": 346,
+        "high_count": 148,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58347377658096,
+          12.92581101644355
+        ]
+      },
+      "properties": {
+        "name": "Jayanagara",
+        "count": 3813,
+        "avg_severity": 7.28,
+        "critical_count": 436,
+        "high_count": 120,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 22
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57095078801619,
+          12.970224351162324
+        ]
+      },
+      "properties": {
+        "name": "Chamarajpet",
+        "count": 3795,
+        "avg_severity": 7.49,
+        "critical_count": 647,
+        "high_count": 524,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 12
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.66277495268312,
+          12.999252266720205
+        ]
+      },
+      "properties": {
+        "name": "Banaswadi",
+        "count": 3759,
+        "avg_severity": 7.58,
+        "critical_count": 598,
+        "high_count": 569,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5711155011765,
+          12.943182621860892
+        ]
+      },
+      "properties": {
+        "name": "Basavanagudi",
+        "count": 3604,
+        "avg_severity": 5.23,
+        "critical_count": 43,
+        "high_count": 100,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 13
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60451712007003,
+          12.96541009335359
+        ]
+      },
+      "properties": {
+        "name": "Ashok Nagar",
+        "count": 3524,
+        "avg_severity": 6.29,
+        "critical_count": 169,
+        "high_count": 110,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62082339913184,
+          12.934974021748108
+        ]
+      },
+      "properties": {
+        "name": "Adugodi",
+        "count": 3332,
+        "avg_severity": 6.3,
+        "critical_count": 184,
+        "high_count": 100,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59593484932374,
+          12.975297264876753
+        ]
+      },
+      "properties": {
+        "name": "Cubbon Park",
+        "count": 3255,
+        "avg_severity": 6.06,
+        "critical_count": 133,
+        "high_count": 97,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 19
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59004317853946,
+          13.03905525137436
+        ]
+      },
+      "properties": {
+        "name": "Hebbala",
+        "count": 3209,
+        "avg_severity": 5.86,
+        "critical_count": 20,
+        "high_count": 227,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58899251970014,
+          12.946863384322187
+        ]
+      },
+      "properties": {
+        "name": "Wilson Garden",
+        "count": 3108,
+        "avg_severity": 5.59,
+        "critical_count": 28,
+        "high_count": 97,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.57299340087437,
+          12.991062133137198
+        ]
+      },
+      "properties": {
+        "name": "Sheshadripuram",
+        "count": 3090,
+        "avg_severity": 5.84,
+        "critical_count": 90,
+        "high_count": 125,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.60585313960587,
+          12.92104648724884
+        ]
+      },
+      "properties": {
+        "name": "Mico Layout",
+        "count": 2588,
+        "avg_severity": 6.87,
+        "critical_count": 60,
+        "high_count": 505,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 11
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54635085977759,
+          13.026972095220994
+        ]
+      },
+      "properties": {
+        "name": "Yeshwanthpura",
+        "count": 2587,
+        "avg_severity": 7.18,
+        "critical_count": 444,
+        "high_count": 233,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5962507732237,
+          13.100761064705525
+        ]
+      },
+      "properties": {
+        "name": "Yelahanka",
+        "count": 2440,
+        "avg_severity": 5.28,
+        "critical_count": 78,
+        "high_count": 75,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.6262952709231,
+          12.882442270983416
+        ]
+      },
+      "properties": {
+        "name": "Hulimavu",
+        "count": 2395,
+        "avg_severity": 4.39,
+        "critical_count": 0,
+        "high_count": 16,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.73143811123319,
+          12.95754997745645
+        ]
+      },
+      "properties": {
+        "name": "Whitefield",
+        "count": 2303,
+        "avg_severity": 9.67,
+        "critical_count": 599,
+        "high_count": 743,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5913725656106,
+          13.017528275345622
+        ]
+      },
+      "properties": {
+        "name": "R.T. Nagar",
+        "count": 1736,
+        "avg_severity": 5.06,
+        "critical_count": 22,
+        "high_count": 58,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.58772573427285,
+          12.904673067298782
+        ]
+      },
+      "properties": {
+        "name": "J.P. Nagar",
+        "count": 1637,
+        "avg_severity": 5.65,
+        "critical_count": 80,
+        "high_count": 52,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 17
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62247687150409,
+          12.917976670894666
+        ]
+      },
+      "properties": {
+        "name": "Madiwala",
+        "count": 1563,
+        "avg_severity": 6.84,
+        "critical_count": 186,
+        "high_count": 83,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5749126159879,
+          12.958913107147843
+        ]
+      },
+      "properties": {
+        "name": "V.V.Puram (C.Pet)",
+        "count": 1556,
+        "avg_severity": 5.24,
+        "critical_count": 40,
+        "high_count": 42,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 16
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5756011932852,
+          13.020608027491443
+        ]
+      },
+      "properties": {
+        "name": "Sadashivanagar",
+        "count": 1445,
+        "avg_severity": 5.8,
+        "critical_count": 104,
+        "high_count": 71,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.51095192023985,
+          12.989752628096948
+        ]
+      },
+      "properties": {
+        "name": "Kamakshipalya",
+        "count": 1431,
+        "avg_severity": 5.67,
+        "critical_count": 43,
+        "high_count": 94,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.55412531691266,
+          12.926986984515999
+        ]
+      },
+      "properties": {
+        "name": "Banashankari",
+        "count": 1202,
+        "avg_severity": 6.16,
+        "critical_count": 36,
+        "high_count": 87,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 10
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54028849956896,
+          13.052360675775862
+        ]
+      },
+      "properties": {
+        "name": "Jalahalli",
+        "count": 1160,
+        "avg_severity": 7.37,
+        "critical_count": 185,
+        "high_count": 83,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.50809872907652,
+          12.961941186614387
+        ]
+      },
+      "properties": {
+        "name": "Jnanabharathi",
+        "count": 1063,
+        "avg_severity": 6.32,
+        "critical_count": 86,
+        "high_count": 44,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.51194769699843,
+          13.037112388994295
+        ]
+      },
+      "properties": {
+        "name": "Peenya",
+        "count": 974,
+        "avg_severity": 6.67,
+        "critical_count": 99,
+        "high_count": 80,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.68739649137001,
+          13.1985312600863
+        ]
+      },
+      "properties": {
+        "name": "Devanahalli Airport",
+        "count": 927,
+        "avg_severity": 5.21,
+        "critical_count": 12,
+        "high_count": 27,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.63713950037818,
+          13.058006041934606
+        ]
+      },
+      "properties": {
+        "name": "Hennuru",
+        "count": 892,
+        "avg_severity": 6.72,
+        "critical_count": 69,
+        "high_count": 86,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.62245701524664,
+          13.029463739461884
+        ]
+      },
+      "properties": {
+        "name": "K.G. Halli",
+        "count": 892,
+        "avg_severity": 6.09,
+        "critical_count": 17,
+        "high_count": 53,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5536207744947,
+          12.878695665951511
+        ]
+      },
+      "properties": {
+        "name": "Thalagattapura",
+        "count": 870,
+        "avg_severity": 5.81,
+        "critical_count": 12,
+        "high_count": 66,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5556202769001,
+          12.905895061509257
+        ]
+      },
+      "properties": {
+        "name": "K.S. Layout",
+        "count": 828,
+        "avg_severity": 7.64,
+        "critical_count": 46,
+        "high_count": 264,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 6
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5042459981228,
+          13.051061399592351
+        ]
+      },
+      "properties": {
+        "name": "Chikkabanavara",
+        "count": 785,
+        "avg_severity": 6.11,
+        "critical_count": 35,
+        "high_count": 93,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.49858352988555,
+          12.920149967323459
+        ]
+      },
+      "properties": {
+        "name": "Kengeri",
+        "count": 464,
+        "avg_severity": 8.02,
+        "critical_count": 102,
+        "high_count": 10,
+        "top_violation": "NO PARKING",
+        "unique_junctions": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.53907745455813,
+          13.011742972195872
+        ]
+      },
+      "properties": {
+        "name": "No Police Station",
+        "count": 338,
+        "avg_severity": 6.61,
+        "critical_count": 36,
+        "high_count": 42,
+        "top_violation": "WRONG PARKING",
+        "unique_junctions": 7
+      }
+    }
+  ]
+}
