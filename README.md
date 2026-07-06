@@ -1,4 +1,4 @@
-# 🛰️ BTP ParkSight v3 — Smart City Parking Intelligence Platform
+# 🛰️ BTP ParkSight — Smart City Parking Intelligence Platform
 
 Full-stack AI platform built on **2.5 lakh real BTP parking violation records** with:
 - Multi-page navigation (Dashboard, Live Map, Hotspots, Predictions, Reports, Settings)
